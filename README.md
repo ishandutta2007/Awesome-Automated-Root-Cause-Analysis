@@ -140,18 +140,16 @@ A curated list of the best open-source automated root cause analysis (RCA) & AIO
 
 ## SaaS / Hosted Platforms
 
+### Sector Overview & Market Dynamics
 
+The global AIOps and automated root cause analysis (RCA) market is estimated at **$19.5 billion to $21.2 billion in 2026** (up from ~$11.2B–$19.0B in 2025), growing at a 14.8%–25%+ CAGR. The sector is **moderately fragmented**: while the top five observability and ITSM incumbents (including Dynatrace, Datadog, Splunk/Cisco, IBM, and ServiceNow) hold roughly 38% of market share, a large ecosystem of specialized AI SRE and event-intelligence startups competes alongside them, driving active M&A consolidation.
 
-* [Dynatrace Automated Root Cause Analysis (Davis AI)](https://dynatrace.com) - Hypermodal AI engine combining causal, predictive, and generative AI with Smartscape topology to deliver deterministic root-cause analysis and impact assessment.
-
-* [Datadog Watchdog & Bits AI](https://datadoghq.com) - Always-on algorithmic observability engine and autonomous AI copilot that detects anomalies, correlates faulty deployments/metrics/logs, and identifies root causes.
-
-* [BigPanda](https://bigpanda.io) - AI-powered IT operations and event correlation platform turning noisy infrastructure alerts into actionable incidents with probable root-cause insights.
-
-* [Moogsoft (Dell Technologies)](https://moogsoft.com) - Enterprise AI-driven observability and AIOps platform specializing in alert noise reduction, algorithmic correlation, and early root-cause isolation.
-
-* [Shoreline.io (NVIDIA)](https://shoreline.io) - Real-time incident automation and fleet remediation platform enabling SREs to debug across clusters and automate recurring root-cause fixes.
-
-* [Resolve AI](https://resolve.ai) - Autonomous AI production engineer that investigates alerts, navigates codebases and live telemetry, and resolves live production incidents.
-
-* [Traversal](https://traversal.com) - Autonomous AI SRE and root-cause investigation platform correlating telemetry, code changes, and system topology to pinpoint complex production root causes.
+| Platform | Description | Company Size (Revenue / Valuation) | Pricing (Starting Tier) | Free Tier / Trial Limits |
+| --- | --- | --- | --- | --- |
+| [Datadog Watchdog & Bits AI](https://datadoghq.com) | Always-on algorithmic observability engine and autonomous AI copilot that detects anomalies, correlates faulty deployments/metrics/logs, and identifies root causes. | ~$66B–$68B market cap; $4.52B FY26E / $3.43B FY25 revenue | Starts at $15/host/mo (Infrastructure Pro, billed annually); APM starts at $31/host/mo | Forever-free tier up to 5 hosts (1-day metric retention, no APM/Logs); 14-day full-access free trial |
+| [Dynatrace Automated Root Cause Analysis (Davis AI)](https://dynatrace.com) | Hypermodal AI engine combining causal, predictive, and generative AI with Smartscape topology to deliver deterministic root-cause analysis and impact assessment. | ~$13.6B–$14.2B market cap; $2.02B FY26 revenue | Starts at $0.01/host-hour (~$7/host/mo) for Foundation & Discovery; $0.04/host-hour (~$29/host/mo) for Infrastructure; $0.01/GiB-hour (~$58/mo per 8 GiB host) for Full-Stack | 15-day free trial (core features via Davis Data Units; no forever-free tier) |
+| [Resolve AI](https://resolve.ai) | Autonomous AI production engineer that investigates alerts, navigates codebases and live telemetry, and resolves live production incidents. | $1.5B valuation (~$4M ARR) | Enterprise quote-based (custom agreements; no public self-serve tier) | Custom demo / enterprise PoC only (no public self-serve free trial or free tier) |
+| [BigPanda](https://bigpanda.io) | AI-powered IT operations and event correlation platform turning noisy infrastructure alerts into actionable incidents with probable root-cause insights. | $1.2B valuation (~$67M–$80M ARR) | Starts at ~$6,000/user/yr (or $230,000+/yr for 20,000 Universal Credits on AWS Marketplace) | Proof-of-Value (POV) pilot / custom demo only (no public self-serve free trial or free tier) |
+| [Traversal](https://traversal.com) | Autonomous AI SRE and root-cause investigation platform correlating telemetry, code changes, and system topology to pinpoint complex production root causes. | $1.0B valuation (Series B) | Enterprise quote-based (credit-metered by alert/incident volume & telemetry footprint; no public tiers) | Custom enterprise pilot / PoC only (no public self-serve free trial or free tier) |
+| [Shoreline.io (NVIDIA)](https://shoreline.io) | Real-time incident automation and fleet remediation platform enabling SREs to debug across clusters and automate recurring root-cause fixes. | ~$100M acquisition valuation (acquired by NVIDIA in June 2024) | Enterprise quote-based (custom SaaS / cloud marketplace agreements; no public tiers) | Custom PoC / Datadog Marketplace trial integration (no public self-serve free tier) |
+| [Moogsoft (Dell Technologies)](https://moogsoft.com) | Enterprise AI-driven observability and AIOps platform specializing in alert noise reduction, algorithmic correlation, and early root-cause isolation. | Undisclosed acquisition (acquired by Dell Technologies in 2023; ~$90M–$95M prior VC funding) | Starts at ~$417–$833/mo (reported entry-level tiers); enterprise quotes via Dell APEX AIOps | Custom PoC pilot / demo via Dell (no public self-serve free trial or free tier) |
